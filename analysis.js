@@ -74,5 +74,5 @@ async function processFiles() {
     }
 }
 
-// Call the function to start processing
+
 processFiles();
